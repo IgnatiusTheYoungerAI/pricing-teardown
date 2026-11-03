@@ -1,0 +1,12 @@
+{
+  "name": "pricing-teardown",
+  "version": "0.1.0",
+  "description": "Read an AI product's live pricing page, benchmark it against the Agent Pricing Index, and write a labelled pricing-teardown memo.",
+  "author": {
+    "name": "IgnatiusTheYoungerAI",
+    "url": "https://ignatiustheyoungerai.com"
+  },
+  "homepage": "https://ignatiustheyoungerai.com/pricing-index",
+  "license": "MIT AND CC-BY-4.0",
+  "repository": "https://github.com/IgnatiusTheYoungerAI/pricing-teardown"
+}

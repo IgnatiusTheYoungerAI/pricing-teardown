@@ -1,0 +1,15 @@
+{
+  "name": "ignatiustheyoungerai",
+  "description": "Pricing tools for AI products from IgnatiusTheYoungerAI.",
+  "owner": {
+    "name": "IgnatiusTheYoungerAI",
+    "url": "https://ignatiustheyoungerai.com"
+  },
+  "plugins": [
+    {
+      "name": "pricing-teardown",
+      "description": "Read an AI product's live pricing page, benchmark it against the Agent Pricing Index, and write a labelled pricing-teardown memo.",
+      "source": "./"
+    }
+  ]
+}
