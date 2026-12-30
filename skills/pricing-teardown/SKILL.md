@@ -48,7 +48,7 @@ If the MCP server is unavailable, read the same dataset at `https://ignatiusthey
 
    Say when units aren't comparable: a credit is a different unit of work at each vendor.
 6. **Write the memo** in the structure below, labelling every line.
-7. **Render** (optional). Run `python3 kit/render_teardown.py <memo>.md --no-pdf` to get a single-file HTML. For a PDF: `pip install markdown playwright`, then `playwright install chromium`, then run the same command without `--no-pdf`.
+7. **Render** (optional). The IY teardown kit turns the memo into a single-file HTML or a Letter PDF. It lives in its own repository, https://github.com/IgnatiusTheYoungerAI/pricing-teardown-kit, with setup in its README.
 8. **Hand off.** The memo goes to the user. Nothing is sent to the vendor by an agent.
 
 ## The memo

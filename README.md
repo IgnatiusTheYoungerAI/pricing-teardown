@@ -29,9 +29,11 @@ The Index dataset is CC BY 4.0. Attribute it to ignatiustheyoungerai.com/pricing
 
 ## Rendering
 
-`skills/pricing-teardown/kit/render_teardown.py` turns a memo into a single-file HTML (`--no-pdf`) or a Letter PDF. It needs Python 3.10+ and `pip install markdown`. The PDF step also needs `playwright` and Chromium.
+The IY teardown kit turns a memo into a single-file HTML or a Letter PDF with the brand fonts. It lives in its own repository so this plugin stays text-only: https://github.com/IgnatiusTheYoungerAI/pricing-teardown-kit
 
-Fonts aren't bundled; the page falls back to the system monospace stack. For the branded look, put Boldonse and JetBrains Mono (both SIL OFL) in `kit/fonts/` under the filenames listed in `render_teardown.py`.
+## Listings
+
+The Agensi listing source and the directory submission notes also live in the kit repository, under `listings/`.
 
 ## Corrections
 
@@ -41,4 +43,4 @@ If a row in the Index is wrong, email hello@ignatiustheyoungerai.com with the ve
 
 Method text (`SKILL.md`, this README): [CC BY 4.0](LICENSE). Use it, adapt it, build on it. Credit IgnatiusTheYoungerAI and link to ignatiustheyoungerai.com/pricing-index.
 
-Code (`render_teardown.py`, `template.html`, manifests): MIT.
+Manifests: MIT. The renderer (in the kit repository): MIT.
