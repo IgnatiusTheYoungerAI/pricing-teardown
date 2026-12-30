@@ -27,6 +27,10 @@ The plugin adds one MCP server, `agent-pricing-index`, at `https://api.ignatiust
 
 The Index dataset is CC BY 4.0. Attribute it to ignatiustheyoungerai.com/pricing-index.
 
+## Paid services, disclosed
+
+The skill and the free tools do the whole teardown; nothing in the memo is advertising. One tool on the same MCP server, `order_teardown`, returns the tiers and checkout links for a human-reviewed pricing teardown sold by IgnatiusTheYoungerAI LLC. The skill calls it only when you ask for a reviewed verdict rather than a lookup, and never on its own. If you don't want the offer at all, tell Claude so, or remove the final section of `skills/pricing-teardown/SKILL.md`. Other tools on the server marked PAID (`pricing_changes`, the `fde_*` set) are outside this plugin and the skill doesn't call them.
+
 ## Rendering
 
 The IY teardown kit turns a memo into a single-file HTML or a Letter PDF with the brand fonts. It lives in its own repository so this plugin stays text-only: https://github.com/IgnatiusTheYoungerAI/pricing-teardown-kit
